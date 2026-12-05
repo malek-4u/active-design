@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — Active Design</title>
+    <meta name="description" content="About Active Design — a creative studio that helps companies build a strong and sustainable visual identity.">
+    <meta name="theme-color" content="#f7b51d">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add('js');
+            try {
+                var l = localStorage.getItem('lang');
+                if (l !== 'ar' && l !== 'en') l = (navigator.language || '').indexOf('ar') === 0 ? 'ar' : 'en';
+                d.lang = l;
+                d.dir = l === 'ar' ? 'rtl' : 'ltr';
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@200;400;500;600;700&family=Barlow:wght@400;500&family=Cairo:wght@200;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+</head>
+<body data-page="about" data-title="titleAbout">
+
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <div class="bg" aria-hidden="true">
+        <div class="bg__left"></div>
+        <div class="bg__right"></div>
+    </div>
+
+    <div class="progress" aria-hidden="true"><div class="progress__bar"></div></div>
+
+    <header class="header">
+        <div class="header__left">
+            <a href="index.html" class="logo logo--header" data-i18n-aria="ariaHome" aria-label="Active Design home">
+                <div class="logo__text">
+                    <span class="logo__active" data-i18n="active">ACTIVE</span>
+                    <span class="logo__design" data-i18n="design">DESIGN</span>
+                </div>
+            </a>
+        </div>
+
+        <nav class="header__nav" id="nav" data-i18n-aria="ariaNav" aria-label="Main navigation">
+            <a href="index.html" class="header__nav-link" data-i18n="navHome">Home</a>
+            <a href="about.html" class="header__nav-link active" data-i18n="navAbout">About</a>
+            <a href="services.html" class="header__nav-link" data-i18n="navServices">Services</a>
+            <a href="project.html" class="header__nav-link" data-i18n="navProject">Projects</a>
+            <a href="contact.html" class="header__nav-link" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="header__right">
+            <div class="header__lang">
+                <button type="button" class="header__lang-btn" data-lang="ar">AR</button>
+                <button type="button" class="header__lang-btn active" data-lang="en">EN</button>
+            </div>
+            <button type="button" class="header__burger" aria-controls="nav" aria-expanded="false" data-i18n-aria="ariaMenu" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main" id="main">
+
+        <section class="page-hero">
+            <div class="wrap">
+                <nav class="crumbs reveal" aria-label="Breadcrumb">
+                    <a href="index.html" data-i18n="navHome">Home</a><span aria-hidden="true">/</span><span data-i18n="navAbout">About</span>
+                </nav>
+                <h1 class="page-hero__title reveal reveal-delay-1" data-i18n="aboutPageTitle">We are Active Design.</h1>
+                <p class="page-hero__lead reveal reveal-delay-2" data-i18n="aboutPageLead">A creative studio for branding and social media that helps companies build a strong, lasting visual identity.</p>
+            </div>
+        </section>
+
+        <section class="section section--about" data-section="story">
+            <div class="about__inner">
+                <div class="about__visual reveal">
+                    <div class="about__image-wrap">
+                        <div class="about__frame" aria-hidden="true">
+                            <span class="about__frame-glow"></span>
+                            <span class="about__frame-outline"></span>
+                            <span class="about__frame-arc about__frame-arc--a"></span>
+                            <span class="about__frame-arc about__frame-arc--b"></span>
+                            <span class="about__frame-notch about__frame-notch--tl"></span>
+                            <span class="about__frame-notch about__frame-notch--tr"></span>
+                            <span class="about__frame-notch about__frame-notch--bl"></span>
+                            <span class="about__frame-notch about__frame-notch--br"></span>
+                            <span class="about__frame-tick about__frame-tick--1"></span>
+                            <span class="about__frame-tick about__frame-tick--2"></span>
+                            <span class="about__frame-tick about__frame-tick--3"></span>
+                            <span class="about__frame-label">01</span>
+                        </div>
+                        <div class="about__image-stage">
+                            <img src="assets/img/astronaut.webp" alt="3D astronaut sitting on a planet with a laptop and a lightbulb" class="about__image" width="590" height="900">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about__content">
+                    <p class="about__label reveal reveal-delay-1" data-i18n="storyLabel">Our story</p>
+                    <h2 class="about__title reveal reveal-delay-2" data-i18n="storyTitle">Design with passion. Innovate with intelligence.</h2>
+                    <p class="about__text reveal reveal-delay-3" data-i18n="storyP1">We believe good design is not decoration — it is how a business earns attention and trust.</p>
+                    <p class="about__text reveal reveal-delay-3" data-i18n="storyP2">That is why we work as an extension of your team: we listen first, then build identities, content and campaigns that speak clearly to your audience.</p>
+                    <p class="about__text reveal reveal-delay-4" data-i18n="storyP3">From a logo to a full digital campaign, every detail is designed to move your brand forward.</p>
+                    <ul class="about__services reveal reveal-delay-4">
+                        <li data-i18n="service1">Brand Identity</li>
+                        <li data-i18n="service2">Social Media Design</li>
+                        <li data-i18n="service3">Visual Content</li>
+                        <li data-i18n="service4">Creative Direction</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="wrap">
+                <div class="duo">
+                    <div class="duo__card duo__card--dark reveal reveal-delay-1">
+                        <h3 data-i18n="missionTitle">Our mission</h3>
+                        <p data-i18n="missionText">To give every business a visual identity and content that make it impossible to ignore.</p>
+                    </div>
+                    <div class="duo__card reveal reveal-delay-2">
+                        <h3 data-i18n="visionTitle">Our vision</h3>
+                        <p data-i18n="visionText">To be the creative partner businesses trust to tell their story.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="wrap">
+            <div class="block__head">
+                <p class="section__label reveal reveal-delay-1" data-i18n="valuesLabel">What drives us</p>
+                <h2 class="section__title reveal reveal-delay-2" data-i18n="valuesTitle">Our values</h2>
+            </div>
+
+                <div class="values">
+                <div class="value reveal reveal-delay-1">
+                    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    <h3 data-i18n="v1t">Passion</h3>
+                    <p data-i18n="v1d">We care about every detail, because details are what people remember.</p>
+                </div>
+                <div class="value reveal reveal-delay-2">
+                    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                    <h3 data-i18n="v2t">Clarity</h3>
+                    <p data-i18n="v2d">Simple ideas, clear messages, honest communication.</p>
+                </div>
+                <div class="value reveal reveal-delay-3">
+                    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg>
+                    <h3 data-i18n="v3t">Intelligence</h3>
+                    <p data-i18n="v3d">Creative choices backed by research and results.</p>
+                </div>
+                <div class="value reveal reveal-delay-4">
+                    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    <h3 data-i18n="v4t">Energy</h3>
+                    <p data-i18n="v4d">We bring momentum to every brief and keep it moving.</p>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="wrap">
+                <figure class="quote reveal">
+                    <blockquote class="quote__text" data-i18n="quoteText">Every success has a team behind it — and we are your marketing team.</blockquote>
+                    <figcaption class="quote__by" data-i18n="quoteBy">— Active Design</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="block" id="process">
+            <div class="wrap">
+            <div class="block__head">
+                <p class="section__label reveal reveal-delay-1" data-i18n="processLabel">How we work</p>
+                <h2 class="section__title reveal reveal-delay-2" data-i18n="processTitle">From first call to launch, in four steps.</h2>
+            </div>
+
+                <div class="steps">
+                <div class="step reveal reveal-delay-1">
+                    <span class="step__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+                    <h3 class="step__title" data-i18n="pr1t">Discover</h3>
+                    <p class="step__desc" data-i18n="pr1d">We learn your business, audience and goals before touching a single pixel.</p>
+                </div>
+                <div class="step reveal reveal-delay-2">
+                    <span class="step__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
+                    <h3 class="step__title" data-i18n="pr2t">Strategy</h3>
+                    <p class="step__desc" data-i18n="pr2d">We shape the idea, the message and the plan that will set you apart.</p>
+                </div>
+                <div class="step reveal reveal-delay-3">
+                    <span class="step__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+                    <h3 class="step__title" data-i18n="pr3t">Create</h3>
+                    <p class="step__desc" data-i18n="pr3d">Design, photography and video come to life, with your feedback at every step.</p>
+                </div>
+                <div class="step reveal reveal-delay-4">
+                    <span class="step__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
+                    <h3 class="step__title" data-i18n="pr4t">Launch &amp; grow</h3>
+                    <p class="step__desc" data-i18n="pr4d">We publish, measure and refine so your brand keeps growing.</p>
+                </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <aside class="rail" id="rail"></aside>
+    <footer class="footer" id="footer"></footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Active Design — Branding &amp; Social Media</title>
+    <meta name="description" content="Active Design is a branding and social media studio: brand identity, social media design, marketing, photography and video for restaurants, clinics, real estate and more.">
+    <meta name="theme-color" content="#f7b51d">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add('js');
+            try {
+                var l = localStorage.getItem('lang');
+                if (l !== 'ar' && l !== 'en') l = (navigator.language || '').indexOf('ar') === 0 ? 'ar' : 'en';
+                d.lang = l;
+                d.dir = l === 'ar' ? 'rtl' : 'ltr';
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@200;400;500;600;700&family=Barlow:wght@400;500&family=Cairo:wght@200;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+</head>
+<body data-page="home" data-title="titleHome">
+
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <div class="bg" aria-hidden="true">
+        <div class="bg__left"></div>
+        <div class="bg__right"></div>
+    </div>
+
+    <div class="progress" aria-hidden="true"><div class="progress__bar"></div></div>
+
+    <header class="header">
+        <div class="header__left">
+            <a href="index.html" class="logo logo--header" data-i18n-aria="ariaHome" aria-label="Active Design home">
+                <div class="logo__text">
+                    <span class="logo__active" data-i18n="active">ACTIVE</span>
+                    <span class="logo__design" data-i18n="design">DESIGN</span>
+                </div>
+            </a>
+        </div>
+
+        <nav class="header__nav" id="nav" data-i18n-aria="ariaNav" aria-label="Main navigation">
+            <a href="index.html" class="header__nav-link active" data-i18n="navHome">Home</a>
+            <a href="about.html" class="header__nav-link" data-i18n="navAbout">About</a>
+            <a href="services.html" class="header__nav-link" data-i18n="navServices">Services</a>
+            <a href="project.html" class="header__nav-link" data-i18n="navProject">Projects</a>
+            <a href="contact.html" class="header__nav-link" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="header__right">
+            <div class="header__lang">
+                <button type="button" class="header__lang-btn" data-lang="ar">AR</button>
+                <button type="button" class="header__lang-btn active" data-lang="en">EN</button>
+            </div>
+            <button type="button" class="header__burger" aria-controls="nav" aria-expanded="false" data-i18n-aria="ariaMenu" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main" id="main">
+
+        <section id="home" class="section section--home" data-section="home">
+            <div class="hero">
+                <div class="hero__copy">
+                    <div class="logo logo--hero reveal" data-i18n-aria="ariaHero" aria-label="Active Design">
+                        <div class="logo__text">
+                            <span class="logo__active" data-i18n="active">ACTIVE</span>
+                            <span class="logo__design" data-i18n="design">DESIGN</span>
+                            <span class="logo__tag" data-i18n="tag">BRANDING- SOCIAL MEDIA</span>
+                        </div>
+                    </div>
+                    <span class="hero__badge reveal reveal-delay-1"><i></i><span data-i18n="heroBadge">Open for new projects</span></span>
+                    <h1 class="hero__title reveal reveal-delay-2" data-i18n="heroTitle">We turn ideas into brands people remember.</h1>
+                    <p class="hero__sub reveal reveal-delay-3" data-i18n="heroSub">Branding, social media, photography and video — everything your business needs to stand out, under one roof.</p>
+                    <div class="hero__cta reveal reveal-delay-4">
+                        <a href="project.html" class="btn"><span data-i18n="heroCta1">View our work</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+                        <a href="contact.html" class="btn btn--ghost"><span data-i18n="heroCta2">Start a project</span></a>
+                    </div>
+                </div>
+
+                <div class="hero__visual reveal reveal-delay-2" aria-hidden="true">
+                    <div class="hero__arrow"></div>
+                    <div class="hero__card hero__card--a"><img src="assets/img/p1-restaurants-thumb.webp" alt="" width="900" height="900"></div>
+                    <div class="hero__card hero__card--b"><img src="assets/img/p5-realestate-thumb.webp" alt="" width="900" height="562"></div>
+                    <div class="hero__card hero__card--c"><img src="assets/img/p2-clinic-thumb.webp" alt="" width="900" height="534"></div>
+                    <span class="hero__chip hero__chip--1"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg><span data-i18n="chip1">Branding</span></span>
+                    <span class="hero__chip hero__chip--2"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg><span data-i18n="chip2">Social</span></span>
+                    <span class="hero__chip hero__chip--3"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg><span data-i18n="chip3">Video</span></span>
+                </div>
+
+                <a href="#about" class="hero__scroll"><span data-i18n="heroScroll">Scroll</span></a>
+            </div>
+        </section>
+
+
+        <section id="about" class="section section--about" data-section="about">
+            <div class="about__inner">
+                <div class="about__visual reveal">
+                    <div class="about__image-wrap">
+                        <div class="about__frame" aria-hidden="true">
+                            <span class="about__frame-glow"></span>
+                            <span class="about__frame-outline"></span>
+                            <span class="about__frame-arc about__frame-arc--a"></span>
+                            <span class="about__frame-arc about__frame-arc--b"></span>
+                            <span class="about__frame-notch about__frame-notch--tl"></span>
+                            <span class="about__frame-notch about__frame-notch--tr"></span>
+                            <span class="about__frame-notch about__frame-notch--bl"></span>
+                            <span class="about__frame-notch about__frame-notch--br"></span>
+                            <span class="about__frame-tick about__frame-tick--1"></span>
+                            <span class="about__frame-tick about__frame-tick--2"></span>
+                            <span class="about__frame-tick about__frame-tick--3"></span>
+                            <span class="about__frame-label">01</span>
+                        </div>
+                        <div class="about__image-stage">
+                            <img src="assets/img/astronaut.webp" alt="3D astronaut sitting on a planet with a laptop and a lightbulb" class="about__image" width="590" height="900">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about__content">
+                    <p class="about__label reveal reveal-delay-1" data-i18n="aboutLabel">About Us</p>
+                    <h2 class="about__title reveal reveal-delay-2" data-i18n="aboutTitle">How do we turn visions into tangible reality?</h2>
+                    <p class="about__text reveal reveal-delay-3" data-i18n="aboutText1">We are committed to providing integrated design and advertising solutions that help companies build a strong and sustainable visual identity in the market.</p>
+                    <p class="about__text reveal reveal-delay-4" data-i18n="aboutText2">We design with passion and innovate with intelligence to give your project a competitive edge that keeps it at the forefront.</p>
+                    <ul class="about__services reveal reveal-delay-4">
+                        <li data-i18n="service1">Brand Identity</li>
+                        <li data-i18n="service2">Social Media Design</li>
+                        <li data-i18n="service3">Visual Content</li>
+                        <li data-i18n="service4">Creative Direction</li>
+                    </ul>
+                    <a href="about.html" class="btn btn--ghost reveal reveal-delay-5"><span data-i18n="aboutMore">More about us</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="block" id="services">
+            <div class="wrap">
+            <div class="block__head">
+                <p class="section__label reveal reveal-delay-1" data-i18n="servicesLabel">What we do</p>
+                <h2 class="section__title reveal reveal-delay-2" data-i18n="servicesTitle">Everything your brand needs, in one place.</h2>
+                <p class="block__lead reveal reveal-delay-3" data-i18n="servicesLead">From the first sketch to the final post, one team takes care of the whole creative journey.</p>
+            </div>
+
+                <div class="svc-grid">
+                <a href="services.html#sv1" class="svc reveal reveal-delay-1">
+                    <span class="svc__num">01</span>
+                    <span class="svc__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></span>
+                    <h3 class="svc__title" data-i18n="sv1t">Brand Identity</h3>
+                    <p class="svc__desc" data-i18n="sv1d">A visual identity that looks like you and sticks in people’s minds: logo, colors, typography and clear usage guidelines.</p>
+                    <span class="svc__more"><span data-i18n="learnMore">Learn more</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                </a>
+                <a href="services.html#sv2" class="svc reveal reveal-delay-2">
+                    <span class="svc__num">02</span>
+                    <span class="svc__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg></span>
+                    <h3 class="svc__title" data-i18n="sv2t">Social Media Design</h3>
+                    <p class="svc__desc" data-i18n="sv2d">Scroll-stopping posts, stories and templates that keep your pages consistent and recognizable.</p>
+                    <span class="svc__more"><span data-i18n="learnMore">Learn more</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                </a>
+                <a href="services.html#sv3" class="svc reveal reveal-delay-3">
+                    <span class="svc__num">03</span>
+                    <span class="svc__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span>
+                    <h3 class="svc__title" data-i18n="sv3t">Marketing &amp; Ads</h3>
+                    <p class="svc__desc" data-i18n="sv3d">Campaigns built around your goals, from strategy and messaging to ads that reach the right audience.</p>
+                    <span class="svc__more"><span data-i18n="learnMore">Learn more</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                </a>
+                <a href="services.html#sv4" class="svc reveal reveal-delay-1">
+                    <span class="svc__num">04</span>
+                    <span class="svc__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></span>
+                    <h3 class="svc__title" data-i18n="sv4t">Photography</h3>
+                    <p class="svc__desc" data-i18n="sv4d">Food, product and brand photography with styling and lighting that makes your work look as good as it is.</p>
+                    <span class="svc__more"><span data-i18n="learnMore">Learn more</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                </a>
+                <a href="services.html#sv5" class="svc reveal reveal-delay-2">
+                    <span class="svc__num">05</span>
+                    <span class="svc__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span>
+                    <h3 class="svc__title" data-i18n="sv5t">Video Production</h3>
+                    <p class="svc__desc" data-i18n="sv5d">Reels, ads and brand stories — scripted, shot and edited to hold attention.</p>
+                    <span class="svc__more"><span data-i18n="learnMore">Learn more</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                </a>
+                <a href="services.html#sv6" class="svc reveal reveal-delay-3">
+                    <span class="svc__num">06</span>
+                    <span class="svc__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></span>
+                    <h3 class="svc__title" data-i18n="sv6t">Creative Direction</h3>
+                    <p class="svc__desc" data-i18n="sv6d">One clear creative idea across every channel, so all your content feels like one brand.</p>
+                    <span class="svc__more"><span data-i18n="learnMore">Learn more</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                </a>
+                </div>
+                <div class="center-cta reveal">
+                    <a href="services.html" class="btn"><span data-i18n="allServices">All services</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="block" id="process">
+            <div class="wrap">
+            <div class="block__head">
+                <p class="section__label reveal reveal-delay-1" data-i18n="processLabel">How we work</p>
+                <h2 class="section__title reveal reveal-delay-2" data-i18n="processTitle">From first call to launch, in four steps.</h2>
+            </div>
+
+                <div class="steps">
+                <div class="step reveal reveal-delay-1">
+                    <span class="step__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+                    <h3 class="step__title" data-i18n="pr1t">Discover</h3>
+                    <p class="step__desc" data-i18n="pr1d">We learn your business, audience and goals before touching a single pixel.</p>
+                </div>
+                <div class="step reveal reveal-delay-2">
+                    <span class="step__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
+                    <h3 class="step__title" data-i18n="pr2t">Strategy</h3>
+                    <p class="step__desc" data-i18n="pr2d">We shape the idea, the message and the plan that will set you apart.</p>
+                </div>
+                <div class="step reveal reveal-delay-3">
+                    <span class="step__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+                    <h3 class="step__title" data-i18n="pr3t">Create</h3>
+                    <p class="step__desc" data-i18n="pr3d">Design, photography and video come to life, with your feedback at every step.</p>
+                </div>
+                <div class="step reveal reveal-delay-4">
+                    <span class="step__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
+                    <h3 class="step__title" data-i18n="pr4t">Launch &amp; grow</h3>
+                    <p class="step__desc" data-i18n="pr4d">We publish, measure and refine so your brand keeps growing.</p>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="project" class="section section--project" data-section="project">
+            <div class="project__content">
+                <p class="section__label reveal reveal-delay-1" data-i18n="projectLabel">Our Work</p>
+                <h2 class="section__title reveal reveal-delay-2" data-i18n="projectTitle">Selected projects.</h2>
+                <div class="project__slider reveal reveal-delay-3" aria-roledescription="carousel">
+                    <button type="button" class="project__nav project__nav--prev" data-i18n-aria="ariaPrev" aria-label="Previous project"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+
+                    <div class="project__viewport">
+                        <div class="project__track">
+                    <article class="project__item" data-cat="restaurants" data-full="assets/img/p1-restaurants.webp">
+                        <div class="project__media project__media--contain" style="--bg:url('assets/img/p1-restaurants-thumb.webp')">
+                            <img src="assets/img/p1-restaurants-thumb.webp" alt="Seafood platter social media post for a restaurant" class="project__image" width="900" height="900" loading="lazy">
+                            <span class="project__tag" data-i18n="catRestaurants">Restaurants</span>
+                        <button type="button" class="project__zoom" data-i18n-aria="ariaEnlarge" aria-label="Enlarge image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
+                        </div>
+                        <div class="project__body">
+                            <span class="project__num">01</span>
+                            <h3 class="project__name" data-i18n="project1">Marketing for restaurants</h3>
+                            <p class="project__desc" data-i18n="project1desc">From concept to plate: marketing, advertising, and professional food photography.</p>
+                        </div>
+                    </article>
+                    <article class="project__item" data-cat="clinics" data-full="assets/img/p2-clinic.webp">
+                        <div class="project__media" style="--bg:url('assets/img/p2-clinic-thumb.webp')">
+                            <img src="assets/img/p2-clinic-thumb.webp" alt="Teeth whitening campaign post for a dental clinic" class="project__image" width="900" height="534" loading="lazy">
+                            <span class="project__tag" data-i18n="catClinics">Clinics</span>
+                        <button type="button" class="project__zoom" data-i18n-aria="ariaEnlarge" aria-label="Enlarge image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
+                        </div>
+                        <div class="project__body">
+                            <span class="project__num">02</span>
+                            <h3 class="project__name" data-i18n="project2">Marketing your clinic</h3>
+                            <p class="project__desc" data-i18n="project2desc">Modern strategies for managing and marketing medical clinics.</p>
+                        </div>
+                    </article>
+                    <article class="project__item" data-cat="video" data-full="assets/img/p3-video.webp">
+                        <div class="project__media" style="--bg:url('assets/img/p3-video-thumb.webp')">
+                            <img src="assets/img/p3-video-thumb.webp" alt="Videographer shooting in a restaurant, storytelling concept" class="project__image" width="900" height="503" loading="lazy">
+                            <span class="project__tag" data-i18n="catVideo">Video</span>
+                        <button type="button" class="project__zoom" data-i18n-aria="ariaEnlarge" aria-label="Enlarge image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
+                        </div>
+                        <div class="project__body">
+                            <span class="project__num">03</span>
+                            <h3 class="project__name" data-i18n="project3">Video shooting</h3>
+                            <p class="project__desc" data-i18n="project3desc">Storytelling videos that put your brand in motion.</p>
+                        </div>
+                    </article>
+                    <article class="project__item" data-cat="products" data-full="assets/img/p4-products.webp">
+                        <div class="project__media project__media--contain" style="--bg:url('assets/img/p4-products-thumb.webp')">
+                            <img src="assets/img/p4-products-thumb.webp" alt="Product photography of a purple dropper bottle" class="project__image" width="900" height="738" loading="lazy">
+                            <span class="project__tag" data-i18n="catProducts">Products</span>
+                        <button type="button" class="project__zoom" data-i18n-aria="ariaEnlarge" aria-label="Enlarge image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
+                        </div>
+                        <div class="project__body">
+                            <span class="project__num">04</span>
+                            <h3 class="project__name" data-i18n="project4">Photographing your products</h3>
+                            <p class="project__desc" data-i18n="project4desc">Professional product &amp; brand photography.</p>
+                        </div>
+                    </article>
+                    <article class="project__item" data-cat="realestate" data-full="assets/img/p5-realestate.webp">
+                        <div class="project__media" style="--bg:url('assets/img/p5-realestate-thumb.webp')">
+                            <img src="assets/img/p5-realestate-thumb.webp" alt="Real estate marketing visual with a tower building" class="project__image" width="900" height="562" loading="lazy">
+                            <span class="project__tag" data-i18n="catRealestate">Real estate</span>
+                        <button type="button" class="project__zoom" data-i18n-aria="ariaEnlarge" aria-label="Enlarge image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
+                        </div>
+                        <div class="project__body">
+                            <span class="project__num">05</span>
+                            <h3 class="project__name" data-i18n="project5">Marketing your real estate projects</h3>
+                            <p class="project__desc" data-i18n="project5desc">Connecting your developments with the right buyers through data-driven marketing.</p>
+                        </div>
+                    </article>
+                    <article class="project__item" data-cat="social" data-full="assets/img/p6-social.webp">
+                        <div class="project__media project__media--contain" style="--bg:url('assets/img/p6-social-thumb.webp')">
+                            <img src="assets/img/p6-social-thumb.webp" alt="Team hands together social media campaign post" class="project__image" width="900" height="900" loading="lazy">
+                            <span class="project__tag" data-i18n="catSocial">Social media</span>
+                        <button type="button" class="project__zoom" data-i18n-aria="ariaEnlarge" aria-label="Enlarge image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
+                        </div>
+                        <div class="project__body">
+                            <span class="project__num">06</span>
+                            <h3 class="project__name" data-i18n="project6">Social media content</h3>
+                            <p class="project__desc" data-i18n="project6desc">Campaign visuals and posts that keep your brand consistent.</p>
+                        </div>
+                    </article>
+                        </div>
+                    </div>
+
+                    <button type="button" class="project__nav project__nav--next" data-i18n-aria="ariaNext" aria-label="Next project"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+
+                    <div class="project__dots" role="tablist" data-i18n-aria="ariaSlides" aria-label="Project slides"></div>
+                </div>
+                <a href="project.html" class="project__view-all-link"><button type="button" class="btn" data-i18n="viewAll">View All Projects</button></a>
+            </div>
+        </section>
+
+        <section class="block" id="why">
+            <div class="wrap why">
+                <div class="why__intro">
+                    <p class="section__label reveal reveal-delay-1" data-i18n="whyLabel">Why Active Design</p>
+                    <h2 class="section__title reveal reveal-delay-2" data-i18n="whyTitle">A team that works like part of yours.</h2>
+                    <p class="block__lead reveal reveal-delay-3" data-i18n="whyLead">We listen first, then design. Every decision is made to make your business easier to notice, remember and choose.</p>
+                    <a href="contact.html" class="btn reveal reveal-delay-4"><span data-i18n="heroCta2">Start a project</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+                </div>
+                <div class="why__grid">
+                    <div class="why__item reveal reveal-delay-1">
+                        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        <h3 data-i18n="w1t">Bilingual by default</h3>
+                        <p data-i18n="w1d">Arabic and English copy and design that feel natural in both.</p>
+                    </div>
+                    <div class="why__item reveal reveal-delay-2">
+                        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                        <h3 data-i18n="w2t">Industry know-how</h3>
+                        <p data-i18n="w2d">Hands-on work with restaurants, clinics and real estate brands.</p>
+                    </div>
+                    <div class="why__item reveal reveal-delay-3">
+                        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                        <h3 data-i18n="w3t">One team, one roof</h3>
+                        <p data-i18n="w3d">Design, photo, video and ads handled together, so nothing gets lost between vendors.</p>
+                    </div>
+                    <div class="why__item reveal reveal-delay-4">
+                        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                        <h3 data-i18n="w4t">Data-driven</h3>
+                        <p data-i18n="w4d">We measure what works and keep improving it.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="block" id="faq">
+            <div class="wrap">
+            <div class="block__head">
+                <p class="section__label reveal reveal-delay-1" data-i18n="faqLabel">FAQ</p>
+                <h2 class="section__title reveal reveal-delay-2" data-i18n="faqTitle">Questions, answered.</h2>
+            </div>
+
+                <div class="faq">
+                <details class="faq__item reveal reveal-delay-1">
+                    <summary><span data-i18n="q1">What services do you offer?</span><span class="faq__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary>
+                    <p data-i18n="a1">We cover branding, social media design, marketing and ads, photography, video production and creative direction — together or one at a time.</p>
+                </details>
+                <details class="faq__item reveal reveal-delay-2">
+                    <summary><span data-i18n="q2">Which industries do you work with?</span><span class="faq__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary>
+                    <p data-i18n="a2">Restaurants, medical clinics, real estate developers and product brands are part of our portfolio, and we are always happy to learn a new field.</p>
+                </details>
+                <details class="faq__item reveal reveal-delay-3">
+                    <summary><span data-i18n="q3">How do we get started?</span><span class="faq__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary>
+                    <p data-i18n="a3">Send us a message by email or WhatsApp. We will talk about your goals, then propose a plan that fits your business.</p>
+                </details>
+                <details class="faq__item reveal reveal-delay-4">
+                    <summary><span data-i18n="q4">Can you work in Arabic and English?</span><span class="faq__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary>
+                    <p data-i18n="a4">Yes. Every project can be delivered in Arabic, English or both.</p>
+                </details>
+                <details class="faq__item reveal reveal-delay-4">
+                    <summary><span data-i18n="q5">Can you handle a project end to end?</span><span class="faq__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></summary>
+                    <p data-i18n="a5">Yes. From the first idea to published content and ads, we can take care of the whole journey.</p>
+                </details>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <aside class="rail" id="rail"></aside>
+    <footer class="footer" id="footer"></footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

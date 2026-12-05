@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — Active Design</title>
+    <meta name="description" content="Selected projects by Active Design across restaurants, clinics, real estate, products and video.">
+    <meta name="theme-color" content="#f7b51d">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add('js');
+            try {
+                var l = localStorage.getItem('lang');
+                if (l !== 'ar' && l !== 'en') l = (navigator.language || '').indexOf('ar') === 0 ? 'ar' : 'en';
+                d.lang = l;
+                d.dir = l === 'ar' ? 'rtl' : 'ltr';
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@200;400;500;600;700&family=Barlow:wght@400;500&family=Cairo:wght@200;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+</head>
+<body data-page="projects" data-title="titleProjects">
+
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <div class="bg" aria-hidden="true">
+        <div class="bg__left"></div>
+        <div class="bg__right"></div>
+    </div>
+
+    <div class="progress" aria-hidden="true"><div class="progress__bar"></div></div>
+
+    <header class="header">
+        <div class="header__left">
+            <a href="index.html" class="logo logo--header" data-i18n-aria="ariaHome" aria-label="Active Design home">
+                <div class="logo__text">
+                    <span class="logo__active" data-i18n="active">ACTIVE</span>
+                    <span class="logo__design" data-i18n="design">DESIGN</span>
+                </div>
+            </a>
+        </div>
+
+        <nav class="header__nav" id="nav" data-i18n-aria="ariaNav" aria-label="Main navigation">
+            <a href="index.html" class="header__nav-link" data-i18n="navHome">Home</a>
+            <a href="about.html" class="header__nav-link" data-i18n="navAbout">About</a>
+            <a href="services.html" class="header__nav-link" data-i18n="navServices">Services</a>
+            <a href="project.html" class="header__nav-link active" data-i18n="navProject">Projects</a>
+            <a href="contact.html" class="header__nav-link" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="header__right">
+            <div class="header__lang">
+                <button type="button" class="header__lang-btn" data-lang="ar">AR</button>
+                <button type="button" class="header__lang-btn active" data-lang="en">EN</button>
+            </div>
+            <button type="button" class="header__burger" aria-controls="nav" aria-expanded="false" data-i18n-aria="ariaMenu" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main" id="main">
+
+        <section class="page-hero">
+            <div class="wrap">
+                <nav class="crumbs reveal" aria-label="Breadcrumb">
+                    <a href="index.html" data-i18n="navHome">Home</a><span aria-hidden="true">/</span><span data-i18n="navProject">Projects</span>
+                </nav>
+                <h1 class="page-hero__title reveal reveal-delay-1" data-i18n="projectTitle">Selected projects.</h1>
+                <p class="page-hero__lead reveal reveal-delay-2" data-i18n="projectLead">A selection of recent work across restaurants, clinics, real estate, products and video.</p>
+            </div>
+        </section>
+
+        <section class="block" style="padding-top:30px">
+            <div class="wrap">
+                <div class="filters reveal">
+                    <button type="button" class="filter is-active" data-filter="all" aria-pressed="true" data-i18n="fAll">All</button>
+                    <button type="button" class="filter" data-filter="restaurants" aria-pressed="false" data-i18n="catRestaurants">Restaurants</button>
+                    <button type="button" class="filter" data-filter="clinics" aria-pressed="false" data-i18n="catClinics">Clinics</button>
+                    <button type="button" class="filter" data-filter="products" aria-pressed="false" data-i18n="catProducts">Products</button>
+                    <button type="button" class="filter" data-filter="realestate" aria-pressed="false" data-i18n="catRealestate">Real estate</button>
+                    <button type="button" class="filter" data-filter="video" aria-pressed="false" data-i18n="catVideo">Video</button>
+                    <button type="button" class="filter" data-filter="social" aria-pressed="false" data-i18n="catSocial">Social media</button>
+                </div>
+                <div class="project__grid-page">
+                    <article class="project__item reveal reveal-delay-1" data-cat="restaurants" data-full="assets/img/p1-restaurants.webp">
+                        <div class="project__media project__media--contain" style="--bg:url('assets/img/p1-restaurants-thumb.webp')">
+                            <img src="assets/img/p1-restaurants-thumb.webp" alt="Seafood platter social media post for a restaurant" class="project__image" width="900" height="900" loading="lazy">
+                            <span class="project__tag" data-i18n="catRestaurants">Restaurants</span>
+                        <button type="button" class="project__zoom" data-i18n-aria="ariaEnlarge" aria-label="Enlarge image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
+                        </div>
+                        <div class="project__body">
+                            <span class="project__num">01</span>
+                            <h3 class="project__name" data-i18n="project1">Marketing for restaurants</h3>
+                            <p class="project__desc" data-i18n="project1desc">From concept to plate: marketing, advertising, and professional food photography.</p>
+                        </div>
+                    </article>
+                    <article class="project__item reveal reveal-delay-2" data-cat="clinics" data-full="assets/img/p2-clinic.webp">
+                        <div class="project__media" style="--bg:url('assets/img/p2-clinic-thumb.webp')">
+                            <img src="assets/img/p2-clinic-thumb.webp" alt="Teeth whitening campaign post for a dental clinic" class="project__image" width="900" height="534" loading="lazy">
+                            <span class="project__tag" data-i18n="catClinics">Clinics</span>
+                        <button type="button" class="project__zoom" data-i18n-aria="ariaEnlarge" aria-label="Enlarge image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
+                        </div>
+                        <div class="project__body">
+                            <span class="project__num">02</span>
+                            <h3 class="project__name" data-i18n="project2">Marketing your clinic</h3>
+                            <p class="project__desc" data-i18n="project2desc">Modern strategies for managing and marketing medical clinics.</p>
+                        </div>
+                    </article>
+                    <article class="project__item reveal reveal-delay-3" data-cat="video" data-full="assets/img/p3-video.webp">
+                        <div class="project__media" style="--bg:url('assets/img/p3-video-thumb.webp')">
+                            <img src="assets/img/p3-video-thumb.webp" alt="Videographer shooting in a restaurant, storytelling concept" class="project__image" width="900" height="503" loading="lazy">
+                            <span class="project__tag" data-i18n="catVideo">Video</span>
+                        <button type="button" class="project__zoom" data-i18n-aria="ariaEnlarge" aria-label="Enlarge image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
+                        </div>
+                        <div class="project__body">
+                            <span class="project__num">03</span>
+                            <h3 class="project__name" data-i18n="project3">Video shooting</h3>
+                            <p class="project__desc" data-i18n="project3desc">Storytelling videos that put your brand in motion.</p>
+                        </div>
+                    </article>
+                    <article class="project__item reveal reveal-delay-1" data-cat="products" data-full="assets/img/p4-products.webp">
+                        <div class="project__media project__media--contain" style="--bg:url('assets/img/p4-products-thumb.webp')">
+                            <img src="assets/img/p4-products-thumb.webp" alt="Product photography of a purple dropper bottle" class="project__image" width="900" height="738" loading="lazy">
+                            <span class="project__tag" data-i18n="catProducts">Products</span>
+                        <button type="button" class="project__zoom" data-i18n-aria="ariaEnlarge" aria-label="Enlarge image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
+                        </div>
+                        <div class="project__body">
+                            <span class="project__num">04</span>
+                            <h3 class="project__name" data-i18n="project4">Photographing your products</h3>
+                            <p class="project__desc" data-i18n="project4desc">Professional product &amp; brand photography.</p>
+                        </div>
+                    </article>
+                    <article class="project__item reveal reveal-delay-2" data-cat="realestate" data-full="assets/img/p5-realestate.webp">
+                        <div class="project__media" style="--bg:url('assets/img/p5-realestate-thumb.webp')">
+                            <img src="assets/img/p5-realestate-thumb.webp" alt="Real estate marketing visual with a tower building" class="project__image" width="900" height="562" loading="lazy">
+                            <span class="project__tag" data-i18n="catRealestate">Real estate</span>
+                        <button type="button" class="project__zoom" data-i18n-aria="ariaEnlarge" aria-label="Enlarge image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
+                        </div>
+                        <div class="project__body">
+                            <span class="project__num">05</span>
+                            <h3 class="project__name" data-i18n="project5">Marketing your real estate projects</h3>
+                            <p class="project__desc" data-i18n="project5desc">Connecting your developments with the right buyers through data-driven marketing.</p>
+                        </div>
+                    </article>
+                    <article class="project__item reveal reveal-delay-3" data-cat="social" data-full="assets/img/p6-social.webp">
+                        <div class="project__media project__media--contain" style="--bg:url('assets/img/p6-social-thumb.webp')">
+                            <img src="assets/img/p6-social-thumb.webp" alt="Team hands together social media campaign post" class="project__image" width="900" height="900" loading="lazy">
+                            <span class="project__tag" data-i18n="catSocial">Social media</span>
+                        <button type="button" class="project__zoom" data-i18n-aria="ariaEnlarge" aria-label="Enlarge image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></button>
+                        </div>
+                        <div class="project__body">
+                            <span class="project__num">06</span>
+                            <h3 class="project__name" data-i18n="project6">Social media content</h3>
+                            <p class="project__desc" data-i18n="project6desc">Campaign visuals and posts that keep your brand consistent.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <aside class="rail" id="rail"></aside>
+    <footer class="footer" id="footer"></footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
